@@ -1,0 +1,351 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  transition: background-image 0.5s ease-in-out;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(0,0,0,0.5);
+  justify-content: flex-end;
+}
+
+
+nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+nav button:hover {
+  color: #FFD700;
+}
+
+
+body.home {
+  background-image: url('./assets/home/one.jpg');
+  background-repeat: no-repeat;
+}
+
+body.destination {
+  background-image: url('./assets/destination/one.jpg');
+}
+
+body.crew {
+  background-image: url('./assets/crew/one.jpg');
+}
+
+body.technology {
+  background-image: url('./assets/technology/one.jpg');
+}
+
+main {
+  color: white;
+  padding: 40px;
+  text-shadow: 1px 1px 2px black;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: flex-end;
+}
+
+.tab-button {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.tab-button:hover {
+  background-color: #eee;
+ 
+}
+
+.tab-button.active {
+  background-color: #333;
+  color: #fff;
+  
+}
+
+.tab-content {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+
+
+}
+
+.tab-content img {
+  max-width: 250px;
+}
+
+.tab-content h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+  display: flex;
+ justify-content: center;
+}
+
+.line {
+  display: flex;
+  flex-direction: column;
+}
+.row{
+  display: flex;
+  flex-direction: row;
+}
+.tab-content p {
+  max-width: 500px;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+
+}
+
+nav button {
+  background: transparent;
+  color: rgb(152, 152, 152);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+nav button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  min-height: 80vh;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-pretitle {
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: #AAA;
+  letter-spacing: 2px;
+}
+
+.hero-title {
+  display: block;
+  font-size: 6rem;
+  text-transform: uppercase;
+  margin: 1rem 0;
+  color: #888;
+}
+
+.hero-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #DDD;
+  max-width: 500px;
+  margin-bottom: 2rem;
+}
+
+.hero-button {
+border-radius: 100%;
+width: 200px;
+height: 200px;
+opacity: 1px;
+font-size: 50px;
+cursor: pointer;
+}
+
+.hero-button:hover {
+  box-shadow: 0 0 0 60px rgba(255, 255, 255, 0.1);
+}
+
+.page-layout {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+.crew-layout {
+  display: flex;
+  flex-direction: row-reverse;
+  height: 100%;
+  width: 100%;
+justify-content: center;
+align-items: center;
+}
+
+.technology-layout {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+ justify-content: space-around;
+ height: 100%;
+ align-self: center;
+}
+
+.technology-image img {
+height: 400px;
+width: 600px;
+
+}
+
+.technology-text {
+  max-width: 500px;
+}
+
+.technology-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.technology-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  
+}
+
+  .hero-button {
+    padding: 1.5rem 3rem;
+    font-size: 1rem;
+  }
+
+ .tab-content,
+  .technology-layout {
+    display: flex;   
+
+  }
+
+.page-layout.reverse {
+  flex-direction: row-reverse;
+}
+.page-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.row {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.image-column {
+  flex: 1 1 300px;
+}
+
+.image-column img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.text-column {
+  flex: 2 1 400px;
+}
+
+.text-column h2 {
+  margin: 0 0 0.5rem;
+}
+
+.technology-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: #fff;
+}
+
+.tech-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tech-tabs .tab-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.tech-tabs .tab-button:hover,
+.tech-tabs .tab-button.active {
+  background: #fff;
+  color: #000;
+}
+
+.tech-content {
+  max-width: 400px;
+  flex: 1;
+}
+
+.tech-pretitle {
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  opacity: 0.6;
+  margin-bottom: 0.5rem;
+}
+
+.tech-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.tech-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.tech-image {
+  flex: 1;
+  max-width: 600px;
+}
+
+.tech-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
